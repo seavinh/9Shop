@@ -1,6 +1,7 @@
 import { inject, Injectable } from '@angular/core';
 import { Clothings } from '../models/Main';
 import { HttpClient } from '@angular/common/http';
+import { environment } from './enviroment';
 
 @Injectable({
   providedIn: 'root',
@@ -346,8 +347,8 @@ export class MainServices {
   }
 
   // telegramBot
-  private botToken = '8381384729:AAG8ImnfH_7qEeg5kDepce42PY0-v0hBYmA';
-  private chatId = '-4899537261';
+  private botToken = environment.botToken;
+  private chatId = environment.chatId;
 
   http = inject(HttpClient);
 
